@@ -6,27 +6,29 @@ const pkg = JSON.parse(readFileSync(new URL('package.json', import.meta.url), 'u
 
 const babelPlugin = () => babel({
 	babelHelpers: 'bundled',
-	exclude: ['node_modules/**']
+	exclude: ['node_modules/**'],
 });
 
-export default [
+const config = [
 	{
 		input: 'src/main.js',
 		output: {
 			name: 'textures',
 			file: pkg.main,
-			format: 'umd'
+			format: 'umd',
 		},
 		plugins: [
 			babelPlugin(),
-			terser({ecma: 5, safari10: true})
-		]
+			terser({ecma: 5, safari10: true}),
+		],
 	},
 	{
 		input: 'src/main.js',
 		output: {file: pkg.module, format: 'es'},
 		plugins: [
-			babelPlugin()
-		]
-	}
+			babelPlugin(),
+		],
+	},
 ];
+
+export default config;

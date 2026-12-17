@@ -1,10 +1,10 @@
 // Guards the public contract of the published files in dist/.
 // Consumers depend on these, so a change here means a breaking release.
-const fs = require('fs');
-const os = require('os');
-const path = require('path');
-const url = require('url');
-const vm = require('vm');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const url = require('node:url');
+const vm = require('node:vm');
 const tape = require('tape');
 const pkg = require('../package.json');
 
