@@ -34,6 +34,7 @@
     "@babel/core": "^7.5.5",
     "@babel/preset-env": "^7.5.5",
     "d3-selection": "^2.0.0",
+    "es-check": "^9.9.2",
     "faucet": "^0.0.1",
     "jsdom": "^19.0.0",
     "np": "^7.4.0",
@@ -48,9 +49,10 @@
   "scripts": {
     "build": "rollup -c",
     "dev": "rollup -c -w",
-    "test": "xo src/**/*.js && xo tests/**/*.js && tape tests/**/*.js | faucet",
+    "test": "xo src/**/*.js && xo tests/**/*.js && npm run check:es5 && tape tests/**/*.js | faucet",
     "pretest": "rollup -c",
-    "pub": "np"
+    "pub": "np",
+    "check:es5": "es-check es5 dist/textures.js && es-check es5 dist/textures.esm.js --module"
   },
   "files": [
     "dist"
