@@ -12,6 +12,11 @@ const root = path.join(__dirname, '..');
 const api = ['circles', 'lines', 'paths'];
 
 const hasApi = (t, textures) => {
+	t.equal(typeof textures, 'object', 'textures is exported');
+	if (!textures) {
+		return;
+	}
+
 	for (const name of api) {
 		t.equal(typeof textures[name], 'function', `textures.${name} is a function`);
 		t.equal(typeof textures[name]().url, 'function', `textures.${name}().url is a function`);
