@@ -49,6 +49,15 @@ svg
   .style('fill', texture.url());
 ```
 
+## Development
+
+Working on this repository requires Node.js 22.22.2+, 24.15+ or 26+ (`nvm install` gets a suitable version). This applies to contributors only, not to projects that use `textures`.
+
+```
+yarn install
+yarn test
+```
+
 ## License
 
 MIT
