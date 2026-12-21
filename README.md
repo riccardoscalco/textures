@@ -28,7 +28,7 @@ You can also use `textures.js` in your HTML page with a `<script>` tag by downlo
 or by using the Unpkg CDN network:
 
 ```html
-<script src="https://unpkg.com/textures@1.2.0/dist/textures.js"></script>
+<script src="https://unpkg.com/textures@1/dist/textures.js"></script>
 ```
 
 Then `textures.js` can be used alongside `d3` with:
