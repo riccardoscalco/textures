@@ -17,7 +17,7 @@ tape(
 		svg.call(texture);
 		t.ok(!svg.select('defs').empty());
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -27,7 +27,7 @@ tape(
 		svg.call(texture);
 		t.ok(!svg.select('defs').select('pattern').empty());
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -37,7 +37,7 @@ tape(
 		svg.call(texture);
 		t.notEqual(svg.select('defs').select('pattern').attr('id'), '');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -47,7 +47,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('patternUnits'), 'userSpaceOnUse');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -58,7 +58,7 @@ tape(
 		t.equal(svg.select('defs').select('pattern').attr('width'), '20');
 		t.equal(svg.select('defs').select('pattern').attr('height'), '20');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -73,7 +73,7 @@ tape(
 		t.equal(path.attr('stroke-linecap'), 'square');
 		t.equal(path.attr('d'), 'M 5,15l5,-10l5,10');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -84,7 +84,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').select('path').attr('stroke-width'), '4');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -95,7 +95,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').select('path').attr('stroke-width'), '12');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -106,7 +106,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').select('path').attr('stroke-width'), '1');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -117,7 +117,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').select('path').attr('stroke-width'), '0.5');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -128,7 +128,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('width'), '40');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -139,7 +139,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('width'), '120');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -150,7 +150,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('width'), '10');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -161,7 +161,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('width'), '5');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -172,7 +172,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').select('rect').attr('fill'), 'firebrick');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -184,7 +184,7 @@ tape(
 		const path = svg.select('defs').select('pattern').select('path');
 		t.equal(path.attr('d'), 'M 10,30l10,-20l10,20');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -196,7 +196,7 @@ tape(
 		const path = svg.select('defs').select('pattern').select('path');
 		t.equal(path.attr('shape-rendering'), 'crispEdges');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -208,7 +208,7 @@ tape(
 		const path = svg.select('defs').select('pattern').select('path');
 		t.equal(path.attr('stroke'), 'red');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -220,7 +220,7 @@ tape(
 		const path = svg.select('defs').select('pattern').select('path');
 		t.equal(path.attr('stroke-width'), '4');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -231,7 +231,7 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('id'), 'xyz');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -242,7 +242,7 @@ tape(
 		svg.call(texture);
 		t.equal(texture.url(), 'url(#xyz)');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -255,7 +255,7 @@ tape(
 		t.equal(path.attr('stroke'), 'black');
 		t.equal(path.attr('stroke-width'), '5');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -267,7 +267,7 @@ tape(
 		const path = svg.select('defs').select('pattern').select('path');
 		t.equal(path.attr('d'), 'M 5 5 l 10 0 l 0 10 l -10 0 Z');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -279,7 +279,7 @@ tape(
 		const path = svg.select('defs').select('pattern').select('path');
 		t.equal(path.attr('d'), 'M 20,60l20,-40l20,40');
 		t.end();
-	}
+	},
 );
 
 tape(
@@ -290,5 +290,5 @@ tape(
 		svg.call(texture);
 		t.equal(svg.select('defs').select('pattern').attr('width'), '60');
 		t.end();
-	}
+	},
 );

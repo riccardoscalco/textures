@@ -31,26 +31,27 @@
   "homepage": "https://github.com/riccardoscalco/textures",
   "dependencies": {},
   "devDependencies": {
-    "@babel/core": "^7.5.5",
-    "@babel/preset-env": "^7.5.5",
-    "d3-selection": "^2.0.0",
-    "faucet": "^0.0.1",
-    "jsdom": "^19.0.0",
-    "np": "^7.4.0",
-    "rollup": "^1.18.0",
-    "rollup-plugin-babel": "^4.3.3",
-    "rollup-plugin-commonjs": "^10.0.2",
-    "rollup-plugin-node-resolve": "^5.2.0",
-    "rollup-plugin-uglify": "^6.0.2",
-    "tape": "^5.0.1",
-    "xo": "^0.39.1"
+    "@babel/core": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
+    "@rollup/plugin-babel": "^7",
+    "@rollup/plugin-terser": "^1",
+    "d3-selection": "^3.0.1",
+    "es-check": "^9.9.2",
+    "faucet": "^0.0.4",
+    "jsdom": "^31.3.0",
+    "np": "^12.1.1",
+    "rollup": "^5",
+    "tape": "^5.11.0",
+    "xo": "^5.0.1"
   },
   "scripts": {
     "build": "rollup -c",
     "dev": "rollup -c -w",
-    "test": "xo src/**/*.js && xo tests/**/*.js && tape tests/**/*.js | faucet",
+    "test": "npm run lint && npm run check:es5 && tape \"tests/**/*.js\" | faucet",
     "pretest": "rollup -c",
-    "pub": "np"
+    "pub": "np",
+    "check:es5": "es-check es5 dist/textures.js && es-check es5 dist/textures.esm.js --module",
+    "lint": "xo \"src/**/*.js\" \"tests/**/*.js\" \"*.mjs\""
   },
   "files": [
     "dist"
